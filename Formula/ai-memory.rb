@@ -1,30 +1,30 @@
 class AiMemory < Formula
   desc "Long-term memory for AI coding agents over MCP and lifecycle hooks"
   homepage "https://aimemory.sh"
-  version "3.7.5"
+  version "3.7.6"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/akitaonrails/ai-memory/releases/download/v#{version}/ai-memory-macos-aarch64.tar.gz"
-      sha256 "0778983ea1e072d7d0e8deced591827d0287658009250713e1da8f756122d5d0"
+      sha256 "fdd58f0b3ae8d67aaccdd1adfc0831a303f281b41fa8b20db6d6464201b17063"
     end
 
     on_intel do
       url "https://github.com/akitaonrails/ai-memory/releases/download/v#{version}/ai-memory-macos-x86_64.tar.gz"
-      sha256 "5d18d51222fbd286e8fba189c3e9c6900632351059c9fa5ec9cf988f5774ffc2"
+      sha256 "43900d6026a131b056ef3996fd9ea494506aba103d8d410aab38f9d4d7e759f8"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/akitaonrails/ai-memory/releases/download/v#{version}/ai-memory-linux-aarch64.tar.gz"
-      sha256 "5e934d18dcabdb996cca7b9f98315fff97656522d7ee297b00af0a0287294b97"
+      sha256 "6fa8c5a2794d0c87f85d764c99572ff1e596b1b719b561444c276b1994e15601"
     end
 
     on_intel do
       url "https://github.com/akitaonrails/ai-memory/releases/download/v#{version}/ai-memory-linux-x86_64.tar.gz"
-      sha256 "e9579b045c90376efa853b06ee4619894d428e2bde7f09e83af898651356d77a"
+      sha256 "c77012f02ee834f2923d807f3b8eec8640b61e7c4499d72692e123a1aec52126"
     end
   end
 
