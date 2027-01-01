@@ -1,20 +1,20 @@
 class AiJail < Formula
   desc "Sandbox wrapper for AI coding agents"
   homepage "https://github.com/akitaonrails/ai-jail"
-  version "3.10.3"  # Rendered from verified release artifacts by release.yml.
+  version "3.10.4"  # Rendered from verified release artifacts by release.yml.
   license "GPL-3.0-only"
 
   on_macos do
     on_arm do
       url "https://github.com/akitaonrails/ai-jail/releases/download/v#{version}/ai-jail-macos-aarch64.tar.gz"
-      sha256 "2778cb81163b1e93b0f3897d9b021cecee6b0b96030cfe6564c2d218db851a31"  # Replaced with the signed archive checksum.
+      sha256 "adeae56a535f3f4c660096806ecdc13accda95fdd71d6ab9529b52752264b2f7"  # Replaced with the signed archive checksum.
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/akitaonrails/ai-jail/releases/download/v#{version}/ai-jail-linux-x86_64.tar.gz"
-      sha256 "5c5a1be6ce1b255b3050a1f2c61d889a2c16f69a4f50b964ac6a8c86f8b01a04"  # Replaced with the verified archive checksum.
+      sha256 "3683e9777d374f63557448913a9c7d2d8557972d9f510121723c3c311902ab9f"  # Replaced with the verified archive checksum.
     end
   end
 
